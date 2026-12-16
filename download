@@ -1,8 +1,0 @@
-# Never commit these
-.env
-*.db
-*.db-*
-auth/
-session/
-start-tunnel.sh
-node_modules/
